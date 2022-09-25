@@ -10,7 +10,7 @@ set warp: `/setWarp <id> <world_name> <x> <y> <z>`
 ***
 
 # warp
-To teleport to a saved loaction.
+To teleport at a saved loaction.
 ## usage
 warp: `/warp <id>`
 ## example
