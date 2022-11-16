@@ -11,9 +11,9 @@ This script languege is used to import middleware into the MMORPG as a script.
 ## Syntax
 
 * <$>
-  command symbole
+>   command symbole
 * __
-  spacer for args, use it after every arg
+>   spacer for args, use it after every arg
 
 ## Tags
 
