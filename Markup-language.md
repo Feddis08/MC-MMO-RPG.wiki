@@ -4,24 +4,24 @@ This script languege is used to import middleware into the MMORPG as a script.
 
 ## Important information
 
-There are only two data_types:
+* There are only two data_types:
   STRING
   INTEGER
 
 ## Syntax
 
-<$>
+* <$>
   command symbole
-__
+* __
   spacer for args, use it after every arg
 
 ## Tags
 
-<SCRIPT_NAME> {{script_name}}; <SCRIPT_NAME>__Test Script!
+* <SCRIPT_NAME> {{script_name}}; <SCRIPT_NAME>__Test Script!
   sets the name of the script, it uses 1 arg.
-<START_EVENT> {{event_name}}; <START_EVENT>__SERVER_START
+* <START_EVENT> {{event_name}}; <START_EVENT>__SERVER_START
   sets the event when the script should start.
-<AUTHOR> {{author_name}}; <AUTHOR>__Feddis08
+* <AUTHOR> {{author_name}}; <AUTHOR>__Feddis08
   sets the author of this script.
 
 ## Basic functions && variables
