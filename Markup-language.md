@@ -41,7 +41,7 @@ __
 <=v,f> {{variable_name[]}} {{function_name}} {{args_for_function}}; <$>__<=v,f>__<@v>message__string.join:__<@s>Hallo, __<@v>player_d_name
   sets the value of mulitible variables by the return values of a function.
 
- <?-> {{tag_id}} <_{{opt}}_> {{value_1}} {{value_2}}; <$>__<?->__0__<_==_>__<@v>foo__<@s>Hallo
+.<?-> {{tag_id}} <_{{opt}}_> {{value_1}} {{value_2}}; <$>__<?->__0__<_==_>__<@v>foo__<@s>Hallo
   does if. If the result of value_1 and value_2 are true when opt is used, then the code will be executed. The statement needs a close tag: <-?> {{tag_id}} that's tag_id is identical to the open if tag. <$>__<-?>__0
   opt["==", "!=", "<", ">"]
 consoleLog: {{value STRING}}; <$>__consoleLog:__<@v>foo
