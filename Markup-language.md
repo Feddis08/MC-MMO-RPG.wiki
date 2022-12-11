@@ -7,6 +7,7 @@ This script languege is used to import middleware into the MMORPG as a script.
 * There are only two data_types:
   STRING
   INTEGER
+* All variables are privat in a script. To share data with other scripts you have to use a "var_pool". You can create such thing and put your variables in it.
 
 ## Syntax
 
@@ -40,6 +41,18 @@ This script languege is used to import middleware into the MMORPG as a script.
 
 * <=v,f> {{variable_name[]}} {{function_name}} {{args_for_function}}; <$>__<=v,f>__<@v>message__string.join:__<@s>Hallo, __<@v>player_d_name
 >   sets the value of mulitible variables by the return values of a function.
+
+* var_pool.create: {{value STRING}}; <$>__var_pool.create:__<@s>test_pool01
+>   creates a new var_pool. value_1 is the pool name.
+
+* var_pool.put: {{value STRING}} {{value STRING}}; <$>__var_pool.put:__<@s>test_pool01__<@v>test
+>   puts a variable in the var_pool. value_1 is the pool name. value_2 is the var name.
+
+* var_pool.get: {{value STRING}} {{value STRING}}; <$>__<=v,f>__<@v>test2__var_pool.get:__<@s>test_pool01__<@s>test
+>   gets a variable from a var_pool. value_1 is the pool name. value_2 is the var name.
+
+* var_pool.change: {{value STRING}} {{value STRING}} {{value STRING}}; <$>__var_pool.change:__<@s>test_pool01__<@v>test__<@s>Hello1
+>   changes a variable of a var_pool. value_1 is the pool name. value_2 is the var name. value_2 is the value.
 
 * < ?-> {{tag_id}} <_{{opt}}_> {{value_1}} {{value_2}}; <$>__< ?'->__0__<_==_>__<@v>foo__<@s>Hello
 >   does if. If the result of value_1 and value_2 are true when opt is used, then the code will be executed. 
