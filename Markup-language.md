@@ -80,5 +80,6 @@ This script languege is used to import middleware into the MMORPG as a script.
 * integer./: {{opt_1 ANY}} {{opt_2 ANY}}; <$>__<=v,f>__<@v>result__integer_/:__<@s>1__<@s>1
 >   subtracts opt_1 and opt_2. return: [result INTEGER];
 
+## Some sample scripts
 
-
+>   [Scripts.zip](https://github.com/Feddis08/MC-MMO-RPG/files/10203418/Scripts.zip)
