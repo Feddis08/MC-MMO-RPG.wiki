@@ -8,6 +8,7 @@ This script languege is used to import middleware into the MMORPG as a script.
   STRING
   INTEGER
 * All variables are privat in a script. To share data with other scripts you have to use a "var_pool". You can create such thing and put your variables in it.
+* Every function is [here]( https://github.com/Feddis08/MC-MMO-RPG/blob/main/src/main/java/at/feddis08/mmorpg/io/text_files/files/file_objects/ScriptFileObject.java) defined(at execute_functions):
 
 ## Syntax
 
